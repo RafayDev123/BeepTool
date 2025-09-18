@@ -1,0 +1,605 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1170px !important;
+}
+
+body {
+    font-family: "Roboto", sans-serif !important;
+    font-weight: 500 !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Roboto", sans-serif !important;
+    font-weight: 600 !important;
+}
+
+div#navbarNav {
+    justify-content: end;
+}
+
+.nav-bar-style {
+    padding: 0px 135px !important;
+}
+
+nav.navbar.navbar-expand-lg.bg-body-tertiary {
+    background-color: #1b3a4ae6 !important;
+}
+
+a.navbar-links {
+    font-size: 14px;
+    color: #fff;
+    text-decoration: none;
+}
+
+ul.nav.navbar-nav.navbar-right.masthead-nav {
+    gap: 45px;
+    align-items: center;
+}
+
+h2.main-banner-main-heading {
+    font-size: 40px;
+    line-height: 55px;
+    text-align: center;
+    max-width: 70%;
+    margin: auto;
+    color: #404040;
+    padding-top: 40px;
+    margin-bottom: 20px;
+    margin-top: 95px;
+}
+
+p.headerPara.wow.fadeInUp {
+    font-size: 18px;
+    color: #404040;
+    margin-bottom: 30px;
+}
+
+a.btn.getStarted.btnStyle {
+    font-size: 21px;
+    font-weight: 500;
+    background: #68ac68;
+    padding: 12px 34px;
+    color: #fff;
+    border: 1.5px solid #68ac68;
+    transition: all 1s ease-in-out;
+}
+
+a.btn.getStarted.btnStyle:hover {
+    background: 0;
+    color: #68ac68;
+}
+
+header {
+    padding-bottom: 55px;
+    background-color: #F2F2F2;
+}
+
+.our-products {
+    padding-top: 65px;
+    padding-bottom: 85px;
+}
+
+a.nav-link.dropdown-toggle.navbar-links.show {
+    color: #fff;
+}
+
+a.nav-link.dropdown-toggle.navbar-links:hover {
+    color: #fff;
+}
+
+a.dropdown-item {
+    color: #fff;
+}
+
+ul.dropdown-menu.show {
+    background-color: #1b3a4ae6;
+}
+
+img.img-box-banner {
+    width: 120px;
+    height: 120px;
+}
+
+h2.text-center.wow.fadeInUp {
+    padding-bottom: 40px;
+}
+
+h4.banner-img-box-heading {
+    text-align: center;
+    font-size: 18px;
+    line-height: 25px;
+    text-decoration: none !important;
+    color: #68ac68;
+    padding-bottom: 10px;
+    border-bottom: 0.5px solid;
+}
+
+span.block {
+    display: block;
+}
+
+h4.banner-img-box-heading:hover {
+    text-decoration: underline !important;
+    color: #68ac68;
+}
+
+a {
+    text-decoration: none !important;
+}
+
+img.section-2-img-box {
+    width: 97%;
+}
+
+div.section-one {
+    padding-top: 60px;
+    padding-bottom: 60px;
+    background: #f1f1f1;
+    text-align: center;
+}
+
+h2.wow.section-one-main-heading.fadeInUp {
+    font-size: 30px;
+    font-weight: 400 !important;
+    line-height: 45px;
+}
+
+p.wow.section-one-para-1.fadeInUp {
+    padding-top: 15px;
+    font-weight: 400 !important;
+}
+
+p.wow.section-one-para-2.fadeInUp {
+    max-width: 91%;
+    padding-top: 5px;
+    margin: auto;
+    padding-bottom: 50px;
+    font-weight: 400 !important;
+}
+
+p.wow.section-one-para-1.section-one-para-3.fadeInUp {
+    padding-top: 18px;
+    padding-bottom: 30px;
+}
+
+div.section-two {
+    padding-top: 40px;
+    padding-bottom: 40px;
+    background: #FFFFFF;
+}
+
+.section-two-text-box {
+    padding: 60px 30px;
+    color: #fff;
+    background: #2F4B5A;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.row.section-two-aligment {
+    justify-content: center;
+}
+
+p.section-two-para-1 {
+    margin-bottom: 9px;
+}
+
+p.section-two-para-2 {
+    margin-bottom: 35px;
+}
+
+.col-md-offset-2.col-md-8 {
+    width: 66%;
+}
+
+h2.text-center.section-two-main-heading.wow.fadeInUp {
+    font-size: 30px;
+    font-weight: 400 !important;
+    padding-bottom: 20px;
+    color: #68ac68;
+}
+
+p.text-center.section-two-para-3.wow.fadeInUp {
+    padding-bottom: 20px;
+    font-weight: 400;
+}
+
+h3.services-section-card-box-heading {
+    font-size: 24px;
+    font-weight: 400 !important;
+    padding-bottom: 5px;
+    padding-top: 5px;
+}
+
+p.services-section-card-box-para {
+    font-weight: 400;
+}
+
+a.services-section-card-box-anchor {
+    color: #23527C;
+}
+
+img.icon-beep-tool {
+    width: 8%;
+}
+
+div.newsletter-section {
+    background-color: #FBFBFB;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    text-align: center;
+}
+
+div.our-services {
+    background: #fff;
+    padding-bottom: 40px;
+    text-align: center;
+    padding-top: 30px;
+}
+
+h1.wow.newsletter-section-main-heading.fadeInUp {
+    font-size: 40px;
+    font-weight: 400 !important;
+    margin-bottom: 13px;
+}
+
+h4.wow.newsletter-section-main-para.fadeInUp {
+    margin-bottom: 51px;
+    font-size: 18px;
+    font-weight: 400 !important;
+}
+
+input#email {
+    background: #fff;
+    color: #9A9A9A;
+    border-radius: 50px;
+    height: 50px;
+    padding: 15px 25px;
+    border: 0;
+    font-size: 16px;
+    box-shadow: none;
+    width: 32%;
+    margin: auto;
+}
+
+button.btn.btn-default {
+    border-radius: 25px;
+    background: #2095F6 !important;
+    color: #fff !important;
+    padding: 12px 50px !important;
+    margin-top: 15px;
+    width: 32%;
+    font-size: 16px;
+}
+
+div.newsletter-section {
+    background-color: #FBFBFB;
+    padding-top: 30px;
+    padding-bottom: 65px;
+    text-align: center;
+}
+
+footer#footer {
+    background-color: #FFFFFF;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    color: #5B577B;
+}
+
+p.footer-para-style {
+    color: #5B577B;
+    font-size: 14px;
+}
+
+h4.fotter-main-heading {
+    font-size: 24px;
+    font-weight: 400 !important;
+    padding-bottom: 33px;
+}
+
+li {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+ul.list {
+    padding: 0;
+    margin: 0;
+}
+
+a.footer-links {
+    font-size: 14px;
+    color: #5B577B;
+    display: inline-block;
+    padding-bottom: 6px;
+    font-weight: 400 !important;
+}
+
+ul.social-icons {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 10px;
+}
+
+div.copyrights {
+    padding-top: 25px;
+    padding-bottom: 10px;
+    font-size: 15px;
+    background: #F6F5FA;
+}
+
+p.copy-right-para {
+    font-weight: 400 !important;
+    color: #7f7d8a;
+}
+
+a.footer-links:hover {
+    color: #B32436;
+}
+
+span.block-1 {
+    display: block;
+}
+
+@media only screen and (max-width: 767px){
+
+.nav-bar-style {
+    padding: 0px 30px !important;
+}
+
+ul.nav.navbar-nav.navbar-right.masthead-nav {
+    gap: 5px;
+    align-items: baseline;
+    padding: 30px 0px;
+}
+
+h2.main-banner-main-heading {
+    font-size: 38px;
+    line-height: 55px;
+    max-width: 100%;
+}
+
+.our-products {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+header {
+    padding-bottom: 25px;
+}
+
+.our-products {
+    padding-top: 35px;
+    padding-bottom: 35px;
+}
+
+h2.text-center.wow.fadeInUp {
+    padding-bottom: 25px;
+}
+
+h4.banner-img-box-heading {
+    margin-bottom: 25px;
+}
+
+img.img-box-banner {
+    width: 100px;
+    height: 100px;
+}
+
+div.section-one {
+    padding-top: 35px;
+    padding-bottom: 35px;
+
+}
+
+h2.wow.section-one-main-heading.fadeInUp {
+    font-size: 24px;
+    font-weight: 400 !important;
+    line-height: 35px;
+}
+
+p.wow.section-one-para-1.fadeInUp {
+    padding-top: 5px;
+    font-weight: 400 !important;
+    margin-bottom: 5px;
+}
+
+p.wow.section-one-para-2.fadeInUp {
+    max-width: 91%;
+    padding-top: 5px;
+    margin: auto;
+    padding-bottom: 20px;
+    font-weight: 400 !important;
+}
+
+div.section-one {
+    padding-top: 25px;
+    padding-bottom: 25px;
+    background: #f1f1f1;
+    text-align: center;
+}
+
+.section-two-text-box {
+    padding: 25px 25px;
+    color: #fff;
+    background: #2F4B5A;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 35px;
+}
+
+h1.wow.newsletter-section-main-heading.fadeInUp {
+    font-size: 30px;
+    font-weight: 400 !important;
+    margin-bottom: 15px;
+}
+
+input#email{
+    width: 75%;
+}
+
+button.btn.btn-default{
+    width: 75%;
+}
+
+footer#footer {
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+h4.fotter-main-heading {
+    padding-top: 25px;
+}
+
+ul.social-icons{
+    justify-content: center;
+}
+
+.copyrights{
+    text-align: center;
+}
+
+
+}
+
+ @media (min-width: 768px) and (max-width: 991px){
+
+.nav-bar-style {
+    padding: 0px 20px !important;
+}
+
+ul.nav.navbar-nav.navbar-right.masthead-nav {
+    gap: 8px;
+    align-items: baseline;
+    padding: 40px 0px;
+}
+
+h2.main-banner-main-heading {
+    font-size: 34px;
+    line-height: 45px;
+    text-align: center;
+    max-width: 82%;
+    margin: auto;
+    color: #404040;
+    padding-top: 40px;
+    margin-bottom: 20px;
+    margin-top: 95px;
+}
+
+p.headerPara.wow.fadeInUp {
+    max-width: 80%;
+    margin: auto;
+    margin-bottom: 30px;
+}
+
+header {
+    padding-bottom: 35px;
+    background-color: #F2F2F2;
+}
+
+.our-products {
+    padding-top: 45px;
+    padding-bottom: 35px;
+}
+
+h4.banner-img-box-heading {
+    text-align: center;
+    font-size: 16px;
+}
+
+span.block-1 {
+    display: none;
+}
+
+h2.wow.section-one-main-heading.fadeInUp {
+    font-size: 25px;
+    font-weight: 400 !important;
+    line-height: 32px;
+}
+
+div.section-one {
+    padding-top: 50px;
+    padding-bottom: 0px;
+    background: #f1f1f1;
+    text-align: center;
+}
+
+.section-two-text-box {
+    padding: 40px 30px;
+    color: #fff;
+    background: #2F4B5A;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+.col-md-offset.col-md-8 {
+    width: 90%;
+}
+
+div.section-two {
+    padding-top: 40px;
+    padding-bottom: 30px;
+    background: #FFFFFF;
+}
+
+h4.wow.newsletter-section-main-para.fadeInUp {
+    margin-bottom: 35px;
+}
+
+h1.wow.newsletter-section-main-heading.fadeInUp {
+    font-size: 35px;
+}
+
+input#email{
+    width: 60%;
+}
+
+button.btn.btn-default{
+    width: 60%;
+}
+
+div.newsletter-section {
+    background-color: #FBFBFB;
+    padding-top: 30px;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+}
+ @media (min-width: 992px) and (max-width: 1199px){
+
+    span.block-1 {
+    display: block;
+}
+
+.col-md-offset.col-md-8 {
+    width: 80%;
+}
+
+.copyrights{
+    text-align: center;
+}
+
+.nav-bar-style {
+    padding: 0px 30px !important;
+}
+}
+ @media (min-width: 1480px) and (max-width: 5120px){
+     .container{
+         width: 1440px !important 
+    }
+}
